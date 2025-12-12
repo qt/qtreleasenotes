@@ -19,6 +19,10 @@ https://doc.qt.io/qt-6.8/.
 Important Changes
 -----------------
 
+### Security fixes
+
+* [CVE-2025-12385](https://nvd.nist.gov/vuln/detail/CVE-2025-12385) in qtdeclarative
+
 ### qtbase
 * 3b0718f296d QDBusReply: apply Rule Of Zero
 Enabled move constructor and move assignment operator.
@@ -502,6 +506,19 @@ editor
 
 Known Issues
 ------------
+
+* Check that your system meets Qt's requirements:
+https://doc.qt.io/qt-6.8/supported-platforms.html
+
+* The RTA (release test automation) reported issues in Qt 6.8.x:
+https://qt-project.atlassian.net/issues/?filter=10287
+
+* See Qt 6.8 known issues from:
+https://wiki.qt.io/Qt_6.8_Known_Issues
+
+* Qt 6.8.6 Open issues in Jira:
+https://qt-project.atlassian.net/issues/?filter=18451
+
 
 Credits for the release goes to:
 ---------------------------------
