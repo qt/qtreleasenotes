@@ -458,6 +458,26 @@ pull-down menu of the Web with QtWebEngine + QVK + Wayland
 destruction
 * [QTBUG-141214](https://qt-project.atlassian.net/browse/QTBUG-141214) WebEngine freezes UI
 * [QTBUG-136637](https://qt-project.atlassian.net/browse/QTBUG-136637) Missing libxml2.so.2 with libxml2 2.14
+* Update bundled libpng to version 1.6.52
+  * CVE-2025-66293
+  * CVE-2025-65018
+  * CVE-2025-64720
+  * CVE-2025-64506
+  * CVE-2025-64505
+* Security patch level 142.0.7444.176
+  * CVE-2025-24928
+  * CVE-2025-13224
+  * CVE-2025-13223
+  * CVE-2025-13042
+  * CVE-2025-12726
+  * CVE-2025-12443
+  * CVE-2025-12441
+  * CVE-2025-12438
+  * CVE-2025-12433
+  * CVE-2025-12429
+  * CVE-2025-11756
+  * CVE-2025-11460
+  * CVE-2025-6021
 
 ### qtdatavis3d
 * [QTBUG-138512](https://qt-project.atlassian.net/browse/QTBUG-138512) The classes in the Qt DataVisualization module do not
